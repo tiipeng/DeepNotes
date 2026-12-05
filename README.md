@@ -423,3 +423,7 @@ frontend/
   lib/            api client · types
 docs/            planning + audit notes (DUE_DILIGENCE · SECURITY_VERIFICATION · QA_REPORT · …)
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).
